@@ -1,0 +1,48 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Grader environment
+.grader/
+
+# Build artifacts
+build/
+dist/
+*.exe
+
+# Course generated files
+.provenance/
+.provenance-manifest
+.unlocked.json
+*.slog
+*.slog.meta
+
+# Course tests
+tests/
+
+# Archives
+*.zip
+
+# IDE settings
+.vscode/
+
+# LaTeX generated files
+*.aux
+*.log
+*.out
+*.toc
+
+# Personal notes
+notes/
+
+# Personal notes
+notes/
+
+# Accidental file
+ssw

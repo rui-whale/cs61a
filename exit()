@@ -1,0 +1,221 @@
+ .gitignore                                         |     33 [32m+[m
+ hw/hw02/hw02/conftest.py                           |      1 [32m+[m
+ hw/hw02/hw02/grader.json                           |      7 [32m+[m
+ hw/hw02/hw02/hw02.py                               |    238 [32m+[m
+ hw/hw02/hw02/pytest.ini                            |      3 [32m+[m
+ hw/hw03/conftest.py                                |      1 [32m+[m
+ hw/hw03/grader.json                                |      7 [32m+[m
+ hw/hw03/hw03.py                                    |    218 [32m+[m
+ hw/hw03/pytest.ini                                 |      3 [32m+[m
+ hw/hw04/conftest.py                                |      1 [32m+[m
+ hw/hw04/grader.json                                |      7 [32m+[m
+ hw/hw04/hw04.py                                    |    209 [32m+[m
+ hw/hw04/link.py                                    |     43 [32m+[m
+ hw/hw04/pytest.ini                                 |      3 [32m+[m
+ hw/hw04/tree.py                                    |     44 [32m+[m
+ hw/hw05/conftest.py                                |      1 [32m+[m
+ hw/hw05/grader.json                                |      7 [32m+[m
+ hw/hw05/hw05.py                                    |     98 [32m+[m
+ hw/hw05/link.py                                    |     43 [32m+[m
+ hw/hw05/pytest.ini                                 |      3 [32m+[m
+ hw/hw06/conftest.py                                |      1 [32m+[m
+ hw/hw06/grader.json                                |      7 [32m+[m
+ hw/hw06/hw06.py                                    |    282 [32m+[m
+ hw/hw06/pytest.ini                                 |      3 [32m+[m
+ lab/lab00/conftest.py                              |      1 [32m+[m
+ lab/lab00/grader.json                              |      7 [32m+[m
+ lab/lab00/lab00.py                                 |     11 [32m+[m
+ lab/lab00/pytest.ini                               |      3 [32m+[m
+ lab/lab01/conftest.py                              |      1 [32m+[m
+ lab/lab01/grader.json                              |      7 [32m+[m
+ lab/lab01/lab01.py                                 |    134 [32m+[m
+ lab/lab01/pytest.ini                               |      3 [32m+[m
+ lab/lab02/conftest.py                              |      1 [32m+[m
+ lab/lab02/grader.json                              |      7 [32m+[m
+ lab/lab02/lab02.py                                 |    127 [32m+[m
+ lab/lab02/pytest.ini                               |      3 [32m+[m
+ lab/lab03/conftest.py                              |      1 [32m+[m
+ lab/lab03/grader.json                              |      7 [32m+[m
+ lab/lab03/lab03.py                                 |    198 [32m+[m
+ lab/lab03/pytest.ini                               |      3 [32m+[m
+ lab/lab04/conftest.py                              |      1 [32m+[m
+ lab/lab04/grader.json                              |      7 [32m+[m
+ lab/lab04/lab04.py                                 |    142 [32m+[m
+ lab/lab04/link.py                                  |     43 [32m+[m
+ lab/lab04/pytest.ini                               |      3 [32m+[m
+ lab/lab05/conftest.py                              |      1 [32m+[m
+ lab/lab05/grader.json                              |      7 [32m+[m
+ lab/lab05/lab05.py                                 |    143 [32m+[m
+ lab/lab05/pytest.ini                               |      3 [32m+[m
+ lab/lab05/tree.py                                  |     44 [32m+[m
+ lab/lab06/conftest.py                              |      1 [32m+[m
+ lab/lab06/grader.json                              |      7 [32m+[m
+ lab/lab06/lab06.py                                 |    223 [32m+[m
+ lab/lab06/pytest.ini                               |      3 [32m+[m
+ lab/lab06/test.py                                  |      2 [32m+[m
+ lab/lab07/conftest.py                              |      1 [32m+[m
+ lab/lab07/grader.json                              |      7 [32m+[m
+ lab/lab07/lab07.py                                 |    106 [32m+[m
+ lab/lab07/pytest.ini                               |      3 [32m+[m
+ notes/cs61a_notes.aux                              |    184 [32m+[m
+ notes/cs61a_notes.log                              |   1540 [32m+[m
+ notes/cs61a_notes.out                              |     73 [32m+[m
+ notes/cs61a_notes.pdf                              |    Bin [31m0[m -> [32m451730[m bytes
+ notes/cs61a_notes.tex                              |   1924 [32m+[m
+ notes/cs61a_notes.toc                              |     73 [32m+[m
+ proj/ants/ants.py                                  |   1001 [32m+[m
+ proj/ants/ants_plans.py                            |    194 [32m+[m
+ proj/ants/conftest.py                              |      1 [32m+[m
+ proj/ants/grader.json                              |      8 [32m+[m
+ proj/ants/gui.py                                   |    318 [32m+[m
+ proj/ants/pyproject.toml                           |      9 [32m+[m
+ proj/ants/pytest.ini                               |     10 [32m+[m
+ proj/ants/static/assets/BeeHive.png                |    Bin [31m0[m -> [32m255783[m bytes
+ .../ants/static/assets/HealthBar/BarBackground.png |    Bin [31m0[m -> [32m13874[m bytes
+ proj/ants/static/assets/HealthBar/GreenFill.png    |    Bin [31m0[m -> [32m2297[m bytes
+ proj/ants/static/assets/HealthBar/RedFill.png      |    Bin [31m0[m -> [32m2414[m bytes
+ proj/ants/static/assets/HealthBar/YellowFill.png   |    Bin [31m0[m -> [32m2256[m bytes
+ proj/ants/static/assets/ants/Fire.gif              |    Bin [31m0[m -> [32m9848[m bytes
+ proj/ants/static/assets/ants/Harvester.gif         |    Bin [31m0[m -> [32m10013[m bytes
+ proj/ants/static/assets/ants/Hungry.gif            |    Bin [31m0[m -> [32m6313[m bytes
+ proj/ants/static/assets/ants/Laser.gif             |    Bin [31m0[m -> [32m19098[m bytes
+ proj/ants/static/assets/ants/Long.gif              |    Bin [31m0[m -> [32m31165[m bytes
+ proj/ants/static/assets/ants/Ninja.gif             |    Bin [31m0[m -> [32m6562[m bytes
+ proj/ants/static/assets/ants/Protector.gif         |    Bin [31m0[m -> [32m29241[m bytes
+ proj/ants/static/assets/ants/Queen.gif             |    Bin [31m0[m -> [32m9830[m bytes
+ proj/ants/static/assets/ants/Scary.gif             |    Bin [31m0[m -> [32m106778[m bytes
+ proj/ants/static/assets/ants/Scuba.gif             |    Bin [31m0[m -> [32m9703[m bytes
+ proj/ants/static/assets/ants/Short.gif             |    Bin [31m0[m -> [32m30476[m bytes
+ proj/ants/static/assets/ants/Slow.gif              |    Bin [31m0[m -> [32m35112[m bytes
+ proj/ants/static/assets/ants/Tank.gif              |    Bin [31m0[m -> [32m36530[m bytes
+ proj/ants/static/assets/ants/Thrower.gif           |    Bin [31m0[m -> [32m26253[m bytes
+ proj/ants/static/assets/ants/Wall.gif              |    Bin [31m0[m -> [32m12556[m bytes
+ proj/ants/static/assets/background.png             |    Bin [31m0[m -> [32m646591[m bytes
+ proj/ants/static/assets/backgroundmusic.mp3        |    Bin [31m0[m -> [32m2643581[m bytes
+ proj/ants/static/assets/bees/Bee.gif               |    Bin [31m0[m -> [32m145816[m bytes
+ proj/ants/static/assets/bees/Boss.gif              |    Bin [31m0[m -> [32m130367[m bytes
+ proj/ants/static/assets/bees/NinjaBee.gif          |    Bin [31m0[m -> [32m149549[m bytes
+ proj/ants/static/assets/bees/Wasp.gif              |    Bin [31m0[m -> [32m147607[m bytes
+ proj/ants/static/assets/colony-drawing.png         |    Bin [31m0[m -> [32m46424[m bytes
+ proj/ants/static/assets/fog.jpg                    |    Bin [31m0[m -> [32m21588[m bytes
+ proj/ants/static/assets/screenshot.gif             |    Bin [31m0[m -> [32m717115[m bytes
+ proj/ants/static/assets/soundeffects/bossbee.mp3   |    Bin [31m0[m -> [32m114937[m bytes
+ proj/ants/static/assets/soundeffects/hitdamage.mp3 |    Bin [31m0[m -> [32m8160[m bytes
+ proj/ants/static/assets/soundeffects/laserbeam.mp3 |    Bin [31m0[m -> [32m29256[m bytes
+ proj/ants/static/assets/soundeffects/leafthrow.mp3 |    Bin [31m0[m -> [32m3840[m bytes
+ proj/ants/static/assets/soundeffects/sonicboom.mp3 |    Bin [31m0[m -> [32m314513[m bytes
+ proj/ants/static/assets/splash.png                 |    Bin [31m0[m -> [32m1956780[m bytes
+ proj/ants/static/assets/testLeaf.png               |    Bin [31m0[m -> [32m299254[m bytes
+ proj/ants/static/assets/tiles/0.png                |    Bin [31m0[m -> [32m22069[m bytes
+ proj/ants/static/assets/tiles/1.png                |    Bin [31m0[m -> [32m22069[m bytes
+ proj/ants/static/assets/tiles/2.png                |    Bin [31m0[m -> [32m22069[m bytes
+ proj/ants/static/assets/tiles/wet.png              |    Bin [31m0[m -> [32m22069[m bytes
+ proj/ants/static/favicon.ico                       |    Bin [31m0[m -> [32m2088[m bytes
+ proj/ants/static/script.js                         |    427 [32m+[m
+ proj/ants/static/socket.io.min.js                  |      7 [32m+[m
+ proj/ants/static/style.css                         |    269 [32m+[m
+ proj/ants/static/utility.js                        |    267 [32m+[m
+ proj/ants/templates/index.html                     |     88 [32m+[m
+ proj/ants/ucb.py                                   |     96 [32m+[m
+ proj/ants/uv.lock                                  |    256 [32m+[m
+ proj/cats/cats.py                                  |    500 [32m+[m
+ proj/cats/cats_gui.py                              |    142 [32m+[m
+ proj/cats/cats_notes.md                            |    793 [32m+[m
+ proj/cats/conftest.py                              |      1 [32m+[m
+ proj/cats/data/common_words.txt                    |   1994 [32m+[m
+ proj/cats/data/final_diff_words.txt                |   8771 [32m+[m
+ proj/cats/data/sample_passages.txt                 |   1691 [32m+[m
+ proj/cats/data/testcases.out                       |    Bin [31m0[m -> [32m16896[m bytes
+ proj/cats/data/words.txt                           | 220012 [32m++++++++++++++++++[m
+ proj/cats/favicons/crying.ico                      |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/grinning.ico                    |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/heart-eyes.ico                  |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/kissing.png                     |    Bin [31m0[m -> [32m1645[m bytes
+ proj/cats/favicons/pouting.ico                     |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/smiling.ico                     |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/tears-of-joy.ico                |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/weary.ico                       |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/favicons/wry.ico                         |    Bin [31m0[m -> [32m15406[m bytes
+ proj/cats/grader.json                              |      7 [32m+[m
+ proj/cats/gui_files/__init__.py                    |      1 [32m+[m
+ proj/cats/gui_files/common_server.py               |    306 [32m+[m
+ proj/cats/gui_files/index.html                     |      1 [32m+[m
+ proj/cats/gui_files/manifest.json                  |     15 [32m+[m
+ proj/cats/gui_files/static/css/main.2db6b480.css   |     10 [32m+[m
+ proj/cats/gui_files/static/js/main.385de1dc.js     |      3 [32m+[m
+ .../static/js/main.385de1dc.js.LICENSE.txt         |    111 [32m+[m
+ .../BlackCatFacingCenter.ae8c435fbe86994b9703.png  |    Bin [31m0[m -> [32m30433[m bytes
+ .../BlackCatFacingLeft.52ae8a4eac77bd425cf4.png    |    Bin [31m0[m -> [32m31327[m bytes
+ .../BlackCatFacingRight.4b047db310f4f21302a8.png   |    Bin [31m0[m -> [32m30066[m bytes
+ .../GoldenCatFacingCenter.e84d29d05b8dc4d1d206.png |    Bin [31m0[m -> [32m39105[m bytes
+ .../GoldenCatFacingLeft.6f18e9db584014b48af2.png   |    Bin [31m0[m -> [32m34532[m bytes
+ .../GoldenCatFacingRight.767a981245ead639579e.png  |    Bin [31m0[m -> [32m34413[m bytes
+ ...parklesCatFacingCenter.102f644e8945944f04d9.png |    Bin [31m0[m -> [32m70394[m bytes
+ ...oldenSparklesCatStage1.f025595e2ef469da3ff9.png |    Bin [31m0[m -> [32m190212[m bytes
+ ...oldenSparklesCatStage2.5a7578ea21eed64931c9.png |    Bin [31m0[m -> [32m234032[m bytes
+ .../media/LeftBlackArm.98e405b4dc6e43f4a03b.png    |    Bin [31m0[m -> [32m20672[m bytes
+ .../LeftBlackArmExtended.3faaadd45e418b1ef035.png  |    Bin [31m0[m -> [32m22760[m bytes
+ ...tBlackArmExtendedExtra.f31f2da672871100694a.png |    Bin [31m0[m -> [32m22245[m bytes
+ .../media/LeftGoldenArm.27c960c2afe7b72f191a.png   |    Bin [31m0[m -> [32m22775[m bytes
+ .../LeftGoldenArmExtended.96adae2c3d1ceb13ab9b.png |    Bin [31m0[m -> [32m24959[m bytes
+ ...GoldenArmExtendedExtra.68848a23e617483b92c1.png |    Bin [31m0[m -> [32m25056[m bytes
+ .../media/LeftOrangeArm.c65057cd50ceb7ebf403.png   |    Bin [31m0[m -> [32m20640[m bytes
+ .../LeftOrangeArmExtended.b38acf56a46d52830c9a.png |    Bin [31m0[m -> [32m22784[m bytes
+ ...OrangeArmExtendedExtra.cd2a94106b08792acb91.png |    Bin [31m0[m -> [32m23401[m bytes
+ .../OrangeCatFacingCenter.5236ab702e7707d28e89.png |    Bin [31m0[m -> [32m33897[m bytes
+ .../OrangeCatFacingLeft.53e780e088fd5eaa8a67.png   |    Bin [31m0[m -> [32m30307[m bytes
+ .../OrangeCatFacingRight.c54acf0ca49c04cec091.png  |    Bin [31m0[m -> [32m32119[m bytes
+ .../media/RightBlackArm.cf98d46ad7085131a73c.png   |    Bin [31m0[m -> [32m19566[m bytes
+ .../RightBlackArmExtended.3a006b5699df3e34d78c.png |    Bin [31m0[m -> [32m22630[m bytes
+ ...tBlackArmExtendedExtra.e37394614c75705e923a.png |    Bin [31m0[m -> [32m21816[m bytes
+ ...kArmExtendedExtraExtra.0f8525ade0f89f69aec9.png |    Bin [31m0[m -> [32m27049[m bytes
+ .../media/RightGoldenArm.19e08694a6965c4f03e1.png  |    Bin [31m0[m -> [32m22706[m bytes
+ ...RightGoldenArmExtended.91514eab49f580e2bbb9.png |    Bin [31m0[m -> [32m25140[m bytes
+ ...GoldenArmExtendedExtra.9c191fc5b4ae3f3b5e7c.png |    Bin [31m0[m -> [32m23098[m bytes
+ ...nArmExtendedExtraExtra.9aa9526707798c364222.png |    Bin [31m0[m -> [32m23788[m bytes
+ .../media/RightOrangeArm.ed704e116c3b90a0426e.png  |    Bin [31m0[m -> [32m21472[m bytes
+ ...RightOrangeArmExtended.97f74261111fdf2be5bc.png |    Bin [31m0[m -> [32m22437[m bytes
+ ...OrangeArmExtendedExtra.c43b009987b9bfd7b71a.png |    Bin [31m0[m -> [32m20192[m bytes
+ ...eArmExtendedExtraExtra.81409ce68476fe9f132d.png |    Bin [31m0[m -> [32m24967[m bytes
+ .../media/explosion.0c1f98ca9c1275031477.mp3       |    Bin [31m0[m -> [32m114937[m bytes
+ .../static/media/keyboard.f96e1d33faa5e7146567.png |    Bin [31m0[m -> [32m97215[m bytes
+ .../static/media/laser.f61eec846cd9c2098b48.mp3    |    Bin [31m0[m -> [32m5760[m bytes
+ .../static/media/meow.70dea35caa948e197724.mp3     |    Bin [31m0[m -> [32m31346[m bytes
+ .../static/media/music.fdad0cdd95c84c4589ea.mp3    |    Bin [31m0[m -> [32m5005207[m bytes
+ .../static/media/orange.e0a290d41ca75ca745dc.png   |    Bin [31m0[m -> [32m32824[m bytes
+ .../static/media/purr.8d1270c8e653860f7631.mp3     |    Bin [31m0[m -> [32m42840[m bytes
+ .../static/media/red1.a9e0ec72c01e0772e0b8.png     |    Bin [31m0[m -> [32m47566[m bytes
+ .../static/media/red2.f287b5781f98aa704578.png     |    Bin [31m0[m -> [32m48518[m bytes
+ .../static/media/typing.0714ccdb11a0289e8cfa.mp3   |    Bin [31m0[m -> [32m5760[m bytes
+ .../static/media/yellow.9fa959267284a4ad23de.png   |    Bin [31m0[m -> [32m16262[m bytes
+ proj/cats/gui_files/svg.py                         |    139 [32m+[m
+ proj/cats/gui_files/svg_test.py                    |     76 [32m+[m
+ proj/cats/multiplayer/FreeMono.ttf                 |    Bin [31m0[m -> [32m343980[m bytes
+ proj/cats/multiplayer/leaderboard_integrity.py     |    119 [32m+[m
+ proj/cats/multiplayer/multiplayer.py               |    232 [32m+[m
+ proj/cats/pytest.ini                               |      7 [32m+[m
+ proj/cats/score.py                                 |     44 [32m+[m
+ proj/cats/ucb.py                                   |     97 [32m+[m
+ proj/cats/utils.py                                 |    142 [32m+[m
+ proj/hog/Hog.spec                                  |     38 [32m+[m
+ proj/hog/HogDebug.spec                             |     38 [32m+[m
+ proj/hog/conftest.py                               |      1 [32m+[m
+ proj/hog/default_graphics.py                       |     74 [32m+[m
+ proj/hog/dice.py                                   |     53 [32m+[m
+ proj/hog/grader.json                               |      7 [32m+[m
+ proj/hog/gui-files/favicon.ico                     |    Bin [31m0[m -> [32m2367[m bytes
+ proj/hog/gui-files/gui.css                         |    161 [32m+[m
+ proj/hog/gui-files/gui.js                          |      4 [32m+[m
+ proj/hog/gui-files/index.html                      |     13 [32m+[m
+ proj/hog/hog.py                                    |    363 [32m+[m
+ proj/hog/hog_gui.py                                |    226 [32m+[m
+ proj/hog/hog_ui.py                                 |    131 [32m+[m
+ .../hog_\351\227\256\351\242\2301_roll_dice.md"    |     57 [32m+[m
+ .../hog_\351\227\256\351\242\2303_take_turn.md"    |     52 [32m+[m
+ "proj/hog/hog_\351\227\256\351\242\2305_play.md"   |     74 [32m+[m
+ ...hog_\351\227\256\351\242\2308_make_averaged.md" |     67 [32m+[m
+ ...\227\256\351\242\2309_max_scoring_num_rolls.md" |     47 [32m+[m
+ proj/hog/pytest.ini                                |      7 [32m+[m
+ proj/hog/ucb.py                                    |     97 [32m+[m
+ ssw                                                |    429 [32m+[m
+ 220 files changed, 246422 insertions(+)
