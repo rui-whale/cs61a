@@ -26,6 +26,11 @@ def count_occurrences(t: Iterator[int], n: int, x: int) -> int:
     2
     """
     "*** YOUR CODE HERE ***"
+    count = 0
+    for i in range(n):
+        if next(t) == x:
+            count+=1
+    return count
 
 
 def repeated(t: Iterator[int], k: int) -> int:
@@ -49,7 +54,18 @@ def repeated(t: Iterator[int], k: int) -> int:
     """
     assert k > 1
     "*** YOUR CODE HERE ***"
-
+    def repeated(t, k):
+        first = next(t)
+        count = 1
+        while count < k:
+            check = next(t)
+            if check == first:
+                count += 1
+            else:
+                first = check
+                count = 1
+        return first
+    return repeated(t,k)
 
 def hailstone(n):
     """Yield the items of the hailstone sequence starting at n.
@@ -61,7 +77,11 @@ def hailstone(n):
     4
     """
     "*** YOUR CODE HERE ***"
-
+    yield n
+    if n%2 == 0:
+        yield from hailstone(n//2)
+    else:
+        yield from hailstone(n*3+1)
 
 def merge(a, b):
     """Yield the items of increasing infinite iterators a and b in order,
@@ -83,11 +103,18 @@ def merge(a, b):
     while True:
         if next_a == next_b:
             "*** YOUR CODE HERE ***"
+            yield next_a
+            next_a = next(a)
+            next_b = next(b)
         elif next_a < next_b:
             "*** YOUR CODE HERE ***"
+            yield next_a
+            next_a = next(a)
         else:
             "*** YOUR CODE HERE ***"
-
+            yield next_b
+            next_b = next(b)
+        
 
 def squares(total: int, k: int) -> Iterator[list[int]]:
     """Yield the ways in which perfect squares greater or equal to k*k sum to total.
@@ -99,8 +126,8 @@ def squares(total: int, k: int) -> Iterator[list[int]]:
     """
     assert total > 0 and k > 0
     if total == k * k:
-        yield ____
+        yield [k*k]
     elif total > k * k:
-        for s in ____:
-            yield ____
+        for s in squares(total-k*k,k):
+            yield s + [k*k]
         yield from squares(total, k + 1)
