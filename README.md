@@ -1,116 +1,36 @@
-\# CS61A — Structure and Interpretation of Computer Programs
+# CS61A Study Journal
 
+*Structure and Interpretation of Computer Programs · UC Berkeley*
 
+This is my study record for CS61A, from early Python exercises to larger programming projects.
 
-This repository contains my coursework, lab exercises, and programming projects completed while studying UC Berkeley's CS61A.
+> **Latest update** · [Lab 07](lab/lab07/lab07.py) practices iterators and generators through sequence merging, the hailstone sequence, and recursive enumeration.
 
+## Coursework
 
+| Section | In this repository |
+| --- | --- |
+| [Homework](hw/) | Homework 02–06 |
+| [Labs](lab/) | Labs 00–07 |
+| [Projects](#projects) | Hog, Cats, and Ants |
 
-The goal of this repository is to document my progress in Python programming, data abstraction, object-oriented programming, recursion, higher-order functions, and fundamental computer science concepts.
+## Projects
 
+| Project | What I built | Concepts practiced |
+| --- | --- | --- |
+| [Hog](proj/hog/) | A dice game simulator with tools for comparing strategies | Game rules, higher-order functions, strategy analysis |
+| [Cats](proj/cats/) | A typing test with speed and accuracy scoring and autocorrect | String processing, recursion, functional programming |
+| [Ants](proj/ants/) | An object-oriented tower defense game inspired by *Plants vs. Zombies* | Class design, inheritance, polymorphism, game state |
 
+## Topics studied
 
-\## Repository Structure
+- **Python fundamentals** · Control flow, iterators, and generators
+- **Functions and recursion** · Higher-order functions, tree recursion, and functional programming
+- **Data abstraction** · Representing and working with linked lists and trees
+- **Object-oriented programming** · Classes, inheritance, and interactions between objects
 
+I add to this record as I work through more assignments, labs, and projects.
 
+## Acknowledgements
 
-```text
-
-cs61a/
-
-├── hw/                 # Homework assignments
-
-├── lab/                # Lab exercises
-
-├── proj/
-
-│   ├── ants/           # Project 3: Ants
-
-│   ├── cats/           # Project 2: Cats
-
-│   └── hog/            # Project 1: Hog
-
-└── .gitignore
-
-```
-
-
-
-\## Projects
-
-
-
-\### Project 1 — Hog
-
-
-
-A dice game simulation involving game logic, higher-order functions, and strategy analysis.
-
-
-
-\### Project 2 — Cats
-
-
-
-A typing test application focusing on strings, recursion, data processing, and functional programming.
-
-
-
-\### Project 3 — Ants
-
-
-
-An object-oriented tower defense game inspired by Plants vs. Zombies.
-
-
-
-Key concepts include:
-
-\- Object-oriented programming
-
-\- Inheritance and polymorphism
-
-\- Class design and interaction
-
-\- Game state management
-
-
-
-\## Topics Studied
-
-
-
-\- Python fundamentals
-
-\- Higher-order functions
-
-\- Recursion and tree recursion
-
-\- Data abstraction
-
-\- Object-oriented programming
-
-\- Linked lists and trees
-
-\- Functional programming
-
-
-
-\## Learning Progress
-
-
-
-This repository is a work in progress. I will continue updating it as I complete more assignments, labs, and projects.
-
-
-
-\## Acknowledgements
-
-
-
-Course materials and project frameworks are based on \[UC Berkeley CS61A](https://cs61a.org/).
-
-
-
-This repository is intended for personal learning and educational reference. Please respect the course's academic integrity policies when using this material.
-
+Please follow the course’s academic integrity policy when using this material. The assignment prompts and project starter code come from [UC Berkeley CS61A](https://cs61a.org/).
