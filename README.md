@@ -4,13 +4,13 @@
 
 This is my study record for CS61A, from early Python exercises to larger programming projects.
 
-> **Latest update** · [Lab 07](lab/lab07/lab07.py) practices iterators and generators through sequence merging, the hailstone sequence, and recursive enumeration.
+> **Latest update** · [Homework 07](hw/hw07/) practices recursion, higher-order functions, and list pattern matching in Gleam. All 19 homework tests pass.
 
 ## Coursework
 
 | Section | In this repository |
 | --- | --- |
-| [Homework](hw/) | Homework 02–06 |
+| [Homework](hw/) | Homework 02–07 |
 | [Labs](lab/) | Labs 00–07 |
 | [Projects](#projects) | Hog, Cats, and Ants |
 
