@@ -4,14 +4,14 @@
 
 This is my study record for CS61A, from early Python exercises to larger programming projects.
 
-> **Latest update** · [Homework 07](hw/hw07/) practices recursion, higher-order functions, and list pattern matching in Gleam. All 19 homework tests pass.
+> **Latest update** · [Lab 08](lab/lab08/) practices tree recursion and list pattern matching in Gleam. All 13 tests pass, including the optional Increasing Rope exercise.
 
 ## Coursework
 
 | Section | In this repository |
 | --- | --- |
 | [Homework](hw/) | Homework 02–07 |
-| [Labs](lab/) | Labs 00–07 |
+| [Labs](lab/) | Labs 00–08 |
 | [Projects](#projects) | Hog, Cats, and Ants |
 
 ## Projects
