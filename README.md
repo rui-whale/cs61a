@@ -4,13 +4,13 @@
 
 This is my study record for CS61A, from early Python exercises to larger programming projects.
 
-> **Latest update** · [Lab 08](lab/lab08/) practices tree recursion and list pattern matching in Gleam. All 13 tests pass, including the optional Increasing Rope exercise.
+> **Latest update** · [Homework 08](hw/hw08/) builds a Gleam interpreter for arithmetic expressions and function calls. All 12 tests pass.
 
 ## Coursework
 
 | Section | In this repository |
 | --- | --- |
-| [Homework](hw/) | Homework 02–07 |
+| [Homework](hw/) | Homework 02–08 |
 | [Labs](lab/) | Labs 00–08 |
 | [Projects](#projects) | Hog, Cats, and Ants |
 
